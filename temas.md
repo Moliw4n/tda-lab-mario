@@ -26,7 +26,7 @@ Ada Lovelace (1815-1852) fue una matemática británica, hija del poeta Lord Byr
 
 ---
 
-### 27/11 · Sonda Voyayer 1
+### 27/11 · Sonda Voyager 1
 
 La Voyager 1 es una sonda de la NASA que salió el 5 de septiembre de 1977 para estudiar Júpiter y Saturno, y después siguió alejándose hasta salir del sistema solar. Es noticia porque el 18 de noviembre de 2026 llegó a un día-luz de la Tierra: su señal tarda un día entero en llegarnos y ningún objeto fabricado por personas había ido tan lejos. Lo cuenta muy bien la [Voyager 1 en Wikipedia](https://es.wikipedia.org/wiki/Voyager_1). Mi curiosidad: en 1990, a petición de Carl Sagan, se dio la vuelta y fotografió la Tierra, que salió como un punto azul pálido más pequeño que un píxel.
 
@@ -38,7 +38,7 @@ La Voyager 1 es una sonda de la NASA que salió el 5 de septiembre de 1977 para 
 | Lo que tarda su señal en llegar | unas 24 horas |
 | Años de viaje | 49 años |
 
-![La sonda Voyager](capturas/voyayer.jpg){: width="300"}
+![La sonda Voyager](capturas/voyager.jpg){: width="300"}
 *La Voyager con su gran antena dirigida hacia la Tierra. Imagen: NASA/JPL, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg)*
 
 **Mi Disco de Oro 2026**
