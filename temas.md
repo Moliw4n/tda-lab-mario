@@ -38,7 +38,7 @@ La Voyager 1 es una sonda de la NASA que salió el 5 de septiembre de 1977 para 
 | Lo que tarda su señal en llegar | unas 24 horas |
 | Años de viaje | 49 años |
 
-![La sonda Voyager](capturas/voyager.jpg){: width="300"}
+![La sonda Voyager](capturas/voyayer.jpg){: width="300"}
 *La Voyager con su gran antena dirigida hacia la Tierra. Imagen: NASA/JPL, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg)*
 
 **Mi Disco de Oro 2026**
